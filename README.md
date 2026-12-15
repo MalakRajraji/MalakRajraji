@@ -1,4 +1,4 @@
-# Bonjour, moi c’est Malak 👋
+# Bonjour, moi c’est Malak 
 
 Étudiante en informatique, je m’intéresse à l’intelligence artificielle, à la data et au développement logiciel. Voici quelques projets réalisés dans le cadre de mes études et de ma pratique.
 
